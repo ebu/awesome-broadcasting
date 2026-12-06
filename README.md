@@ -59,6 +59,7 @@ A curated list of amazingly awesome open source resources for broadcasters.
 * [PiClock](https://github.com/simonhyde/PiClock) - Customisable network based displays of clocks, on-air, mic live and other studio indicators.
 * [PiClock Advanced](https://github.com/ael/piclock_advanced) - Improved version of PiRSClock-Full with changed layout, added timers and network capabilities.
 * [PiRSClock-Full](https://github.com/jdgwarren/pirsclockfull) - Radio Studio Clock with studio indicators for mics, telephones etc.
+* [ProTimer](https://github.com/srdjankotarlic/protimer) - Stage timer for live events with up to three countdown, stopwatch or clock timers routed to separate screens, rundown auto-advance, luma/chroma key background and Stream Deck XL control.
 
 ## Codecs
 
