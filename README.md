@@ -317,6 +317,7 @@ The [Networked Media Open Specifications](https://specs.amwa.tv/nmos/) are thems
 * [TallyLights](https://github.com/michalramus/TallyLights) - DIY tally lights supporting TSL 3.1 and 5.0 protocols, built around the WeMos D1 Mini microcontroller.
 * [vMix-EmberPlus](https://github.com/mattlamb99/vMix-EmberPlus) - vMix to EmberPlus gateway. Control vMix from any EmberPlus broadcast controller like Lawo's VSM or EVS's Cerebrum.
 * [wifi-tally](https://github.com/wifi-tally/wifi-tally) - Affordable WiFi-enabled tally light system based on NodeMCU/ESP8266, supporting multiple video mixers.
+* [YapCam Floating Teleprompter](https://github.com/founden-bot/yapcam-floating-teleprompter) - Browser-extension teleprompter and OBS Studio custom dock that scrolls a script beside the camera, following the presenter's voice or at a set speed.
 
 # Resources
 Various resources, such as books, websites and articles, for improving your skills and knowledge.
