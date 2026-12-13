@@ -303,6 +303,7 @@ The [Networked Media Open Specifications](https://specs.amwa.tv/nmos/) are thems
 * [Subtitling Conversion Framework (SCF)](https://github.com/Irt-Open-Source/scf) - Modules for converting subtitle formats, incl. EBU STL and EBU-TT files.
 * [Timed Text Toolkit (ttt)](https://github.com/skynav/ttt) - Tools that support/use the W3C Timed Text Markup Language (TTML).
 * [ttconv](https://github.com/sandflow/ttconv) - Subtitle conversion library and CLI tool. Converts between STL, SRT, TTML, SCC, TTML and WebVTT files.
+* [WebVTT Lab](https://github.com/chcbz/kit) - Offline browser tool for checking WebVTT cue text, timing and duplicate ID lookups.
 
 ## Video Production
 
