@@ -63,6 +63,7 @@ A curated list of amazingly awesome open source resources for broadcasters.
 ## Codecs
 
 * [FLAC](https://www.xiph.org/flac/) - Free Lossless Audio Coding, used by some broadcasters for audio exchange, storage.
+* [hevc.js](https://github.com/lid-labs/hevc.js) - HEVC/H.265 decoder in WebAssembly, with plugins for dash.js, hls.js and Shaka Player, for browsers without a system decoder.
 * [Lame](https://lame.sourceforge.io/) - A high quality MPEG Audio Layer III (MP3) encoder.
 * [opencore-amr](https://sourceforge.net/projects/opencore-amr/) - Audio codecs extracted from Android Open Source Project, including AAC.
 * [Opus](https://www.opus-codec.org/) - A totally open, royalty-free, highly versatile audio codec.
