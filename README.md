@@ -183,6 +183,7 @@ A curated list of amazingly awesome open source resources for broadcasters.
 * [Sonic Visualiser](https://www.sonicvisualiser.org/) - An application for viewing and analysing the contents of music audio files.
 * [StreamPilot](https://github.com/AlexandreLicinio/streampilot) - Real-time supervision and geolocation of mobile video transmitters (Haivision SST/StreamHub). GPS tracking, link metrics, Slack notifications and session reporting.
 * [VMAF](https://github.com/Netflix/vmaf) - Perceptual video quality assessment based on multi-method fusion.
+* [WebAudio Diagnostics Snippets](https://github.com/sunrain113/webaudio-diagnostics-snippets) - Zero-dependency Web Audio API routines for A/V lip-sync offset calculation, 12-TET pitch readout, and pink-noise speaker checks.
 * [Wisual](https://github.com/MarcAntoine-Arnaud/wisual) - A web service for Visual Quality Assessment, which supports PSNR, SSIM, VQM, etc.
 
 ## Multimedia content processing
