@@ -184,6 +184,7 @@ A curated list of amazingly awesome open source resources for broadcasters.
 * [StreamPilot](https://github.com/AlexandreLicinio/streampilot) - Real-time supervision and geolocation of mobile video transmitters (Haivision SST/StreamHub). GPS tracking, link metrics, Slack notifications and session reporting.
 * [VMAF](https://github.com/Netflix/vmaf) - Perceptual video quality assessment based on multi-method fusion.
 * [Wisual](https://github.com/MarcAntoine-Arnaud/wisual) - A web service for Visual Quality Assessment, which supports PSNR, SSIM, VQM, etc.
+* [YAMS Analyzer](https://github.com/Leonezz/media-server) - Inspects frame timing and bitstream errors in recordings and live streams.
 
 ## Multimedia content processing
 
