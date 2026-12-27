@@ -289,6 +289,7 @@ The [Networked Media Open Specifications](https://specs.amwa.tv/nmos/) are thems
 
 * [Owncast](https://github.com/owncast/owncast) - Selfhosted video streaming platform (https://owncast.online/)
 * [PeerTube](https://github.com/Chocobozzz/PeerTube) - ActivityPub-federated video streaming platform using P2P directly in your web browser. (https://joinpeertube.org/)
+* [StreamKit](https://github.com/saftman/streamkit) - Open source local dashboard and setup helper for OBS and MediaMTX relays with RTMP/SRT ingest parsing, OBS WebSocket probing and offline HTML overlays.
 
 ## Subtitling
 
