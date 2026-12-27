@@ -287,6 +287,7 @@ The [Networked Media Open Specifications](https://specs.amwa.tv/nmos/) are thems
 
 ## Streaming
 
+* [Open Streamer](https://github.com/ntt0601zcoder/open-streamer) - Live media server in Go with RTMP, RTSP, SRT, HLS and DASH, input failover, transcoding and DVR.
 * [Owncast](https://github.com/owncast/owncast) - Selfhosted video streaming platform (https://owncast.online/)
 * [PeerTube](https://github.com/Chocobozzz/PeerTube) - ActivityPub-federated video streaming platform using P2P directly in your web browser. (https://joinpeertube.org/)
 
