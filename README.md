@@ -41,6 +41,7 @@ A curated list of amazingly awesome open source resources for broadcasters.
 * [caspar-obs-client](https://github.com/michalramus/caspar-obs-client) - Python GUI application for seamless integration between CasparCG media servers and OBS Studio.
 * [CasparCG](http://www.casparcg.com/) - A professional graphics and video play-out software, proven in 24/7 broadcasts since 2006.
 * [ffplayout](https://github.com/ffplayout/ffplayout) - Rust and FFmpeg based playout from folder or playlists.
+* [HyperFrames](https://github.com/heygen-com/hyperframes) - Framework that renders HTML, CSS and JavaScript graphics (titles, lower thirds, charts) to deterministic MP4 video from a CLI, with a catalog of ready-made blocks and skills for AI coding agents.
 * [Macadam](https://github.com/Streampunk/macadam) - Blackmagic Node.js bindings that support HTML/CSS (via [Electron](https://www.electronjs.org/)) and SVG (via [Sevruga](https://github.com/Streampunk/sevruga)) graphics.
 * [Nebula](https://github.com/nebulabroadcast) - Media asset management and broadcast automation system.
 * [NodeCG](https://www.nodecg.dev/) - Broadcast graphics rendered in a browser using Node.js.
